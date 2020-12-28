@@ -3,7 +3,7 @@
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| username        | string(15)| not null, unique      |
+| username        | string    | not null, unique      |
 | email           | string    | not null, unique      |
 | hashed password | string    | not null              |
 | created at      | datetime  | not null              |
