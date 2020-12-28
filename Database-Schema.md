@@ -27,9 +27,29 @@
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
 | name            | string    | not null              |
-| reviews         | text      | not null              |
 | userId          | integer   | foreign key           |
-| movieId         | string    | foreign key           |
+| movieId         | integer    | foreign key           |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
+
+# Reviews
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| ID (pk)         | integer   | not null, primary key |
+| reviews         | text      | not null              |
+| userId          | integer   | foreign key           |
+| movieId         | integer   | foreign key           |
+| created at      | datetime  | not null              |
+| updated at      | datetime  | not null              |
+
+# Actors
+
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| ID (pk)         | integer   | not null, primary key |
+| name            | string    | not null              |
+| movieId         | integer   | foreign key           |
+| created at      | datetime  | not null              |
+| updated at      | datetime  | not null              |
+
 
