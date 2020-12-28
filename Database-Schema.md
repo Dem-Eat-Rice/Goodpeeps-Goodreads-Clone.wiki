@@ -15,7 +15,7 @@
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
 | title           | string    | not null, unique      |
-| synopsis        | string    | not null, unique      |
+| synopsis        | text      | not null              |
 | actors          | string    | not null              |
 | status          | ENUM      | not null              |
 | created at      | datetime  | not null              |
