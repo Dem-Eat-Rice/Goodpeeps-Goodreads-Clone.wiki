@@ -17,6 +17,7 @@
 | title           | string    | not null, unique      |
 | synopsis        | text      | not null              |
 | actors          | string    | not null              |
+| director        | string    | not null              |
 | status          | ENUM      | not null              |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
