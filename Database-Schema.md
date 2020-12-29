@@ -21,24 +21,24 @@
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-# MovieShelf
+# Shelf
 
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
 | name            | string    | not null              |
 | userId          | integer   | foreign key           |
-| movieId         | integer    | foreign key           |
+| movieId         | integer    | foreign key          |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-# Reviews
+# ShelfMovies
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| reviews         | text      | not null              |
-| userId          | integer   | foreign key           |
-| movieId         | integer   | foreign key           |
+| name            | string    | not null              |
+| shelfId         | integer   | foreign key           |
+| movieId         | integer   | foreign key          |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
