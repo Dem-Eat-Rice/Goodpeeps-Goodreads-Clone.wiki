@@ -14,7 +14,7 @@
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| title           | string    | not null, unique      |
+| title           | string    | not null              |
 | synopsis        | text      | not null              |
 | actors          | string    | not null              |
 | director        | string    | not null              |
