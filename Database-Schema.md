@@ -21,35 +21,24 @@
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-# Shelf
+# Shelves
 
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| name            | string    | not null              |
+| name            | ENUM      | not null              |
 | userId          | integer   | foreign key           |
-| movieId         | integer    | foreign key          |
+| movieId         | integer   | foreign key           |
+| review          | text      |                       |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-# ShelfMovies
+# MoviesShelves
+
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| name            | string    | not null              |
 | shelfId         | integer   | foreign key           |
-| movieId         | integer   | foreign key          |
-| created at      | datetime  | not null              |
-| updated at      | datetime  | not null              |
-
-# Actors
-
-| Column Name     | Data Type | Details               |
-|-----------------|-----------|-----------------------|
-| ID (pk)         | integer   | not null, primary key |
-| name            | string    | not null              |
 | movieId         | integer   | foreign key           |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
-
-
