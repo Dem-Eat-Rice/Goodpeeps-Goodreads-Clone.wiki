@@ -16,7 +16,6 @@
 | ID (pk)         | integer   | not null, primary key |
 | title           | string    | not null              |
 | description     | text      | not null              |
-| status          | string    |                       |
 | actors          | string    | not null              |
 | director        | string    | not null              |
 | created at      | datetime  | not null              |
@@ -39,6 +38,7 @@
 | ID (pk)         | integer   | not null, primary key |
 | shelfId         | integer   | foreign key           |
 | movieId         | integer   | foreign key           |
+| status          | string    |                       |
 | review          | text      |                       |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
