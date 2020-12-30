@@ -29,8 +29,6 @@
 | ID (pk)         | integer   | not null, primary key |
 | name            | ENUM      | not null              |
 | userId          | integer   | foreign key           |
-| movieId         | integer   | foreign key           |
-| review          | text      |                       |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
@@ -41,5 +39,6 @@
 | ID (pk)         | integer   | not null, primary key |
 | shelfId         | integer   | foreign key           |
 | movieId         | integer   | foreign key           |
+| review          | text      |                       |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
