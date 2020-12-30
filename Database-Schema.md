@@ -18,7 +18,6 @@
 | synopsis        | text      | not null              |
 | actors          | string    | not null              |
 | director        | string    | not null              |
-| status          | ENUM      | not null              |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
@@ -40,5 +39,6 @@
 | shelfId         | integer   | foreign key           |
 | movieId         | integer   | foreign key           |
 | review          | text      |                       |
+| status          | ENUM      | not null              |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
