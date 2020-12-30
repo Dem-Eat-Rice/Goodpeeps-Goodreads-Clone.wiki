@@ -26,7 +26,7 @@
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| name            | ENUM      | not null              |
+| name            | string    | not null              |
 | userId          | integer   | foreign key           |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
@@ -39,6 +39,5 @@
 | shelfId         | integer   | foreign key           |
 | movieId         | integer   | foreign key           |
 | review          | text      |                       |
-| shelveName      | ENUM      | not null              |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
