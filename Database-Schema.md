@@ -15,7 +15,7 @@
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
 | title           | string    | not null              |
-| synopsis        | text      | not null              |
+| description     | text      | not null              |
 | actors          | string    | not null              |
 | director        | string    | not null              |
 | created at      | datetime  | not null              |
