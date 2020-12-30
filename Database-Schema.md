@@ -39,6 +39,6 @@
 | shelfId         | integer   | foreign key           |
 | movieId         | integer   | foreign key           |
 | review          | text      |                       |
-| status          | ENUM      | not null              |
+| shelveName      | ENUM      | not null              |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
