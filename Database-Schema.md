@@ -31,7 +31,7 @@
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-Shelves belongs to Users
+_Shelves_ belongs to _Users_
 
 # MoviesShelves
 
@@ -45,5 +45,5 @@ Shelves belongs to Users
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
-MoviesShelves belongs to Movies
-MoviesShelves belongs to Shelves
+_MoviesShelves_ belongs to _Movies_
+_MoviesShelves_ belongs to _Shelves_
