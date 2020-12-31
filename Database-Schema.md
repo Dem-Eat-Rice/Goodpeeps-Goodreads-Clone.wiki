@@ -31,6 +31,8 @@
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
 
+Shelves belongs to Users
+
 # MoviesShelves
 
 | Column Name     | Data Type | Details               |
@@ -42,3 +44,6 @@
 | review          | text      |                       |
 | created at      | datetime  | not null              |
 | updated at      | datetime  | not null              |
+
+MoviesShelves belongs to Movies
+MoviesShelves belongs to Shelves
