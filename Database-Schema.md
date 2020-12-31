@@ -46,4 +46,5 @@ _Shelves_ belongs to _Users_
 | updated at      | datetime  | not null              |
 
 _MoviesShelves_ belongs to _Movies_
+
 _MoviesShelves_ belongs to _Shelves_
